@@ -1,0 +1,30 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+.env.*
+
+# MATLAB / Octave temporary files
+*.asv
+*.m~
+
+# ANSYS HFSS lock & autosave files (keeps .aedt project files tracked)
+*.aedt.lock
+*.aedt.auto
+*.aedtz.lock
+*.results/
+
+# Microsoft Office temporary / lock files & generic temp artifacts
+~$*
+*.tmp
+~WRL*.tmp
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
